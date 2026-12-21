@@ -305,6 +305,12 @@ tbody tr:nth-child(odd) th {
 .page,
 .post {
   margin-bottom: 4em;
+
+  font-family: "SourceHanSerif", serif;
+}
+
+blockquote {
+  font-family: "ZhuqueFangsong", cursive, serif;
 }
 
 /* Blog post or page title */
